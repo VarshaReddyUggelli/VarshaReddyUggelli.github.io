@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Varsha Reddy | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #0f0f0f; color: #e0e0e0; }
+
+    nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 60px; background: #0f0f0f;
+      border-bottom: 1px solid #222; position: sticky; top: 0; z-index: 100;
+    }
+    nav .logo { font-size: 20px; font-weight: 700; color: #a78bfa; }
+    nav ul { list-style: none; display: flex; gap: 30px; }
+    nav ul a { color: #ccc; text-decoration: none; font-size: 14px; }
+    nav ul a:hover { color: #a78bfa; }
+
+    .hero {
+      min-height: 100vh; display: flex; flex-direction: column;
+      justify-content: center; align-items: center; text-align: center;
+      padding: 40px 20px;
+    }
+    .hero h1 { font-size: 52px; font-weight: 700; color: #fff; }
+    .hero h1 span { color: #a78bfa; }
+    .hero p { font-size: 20px; color: #aaa; margin: 16px 0 32px; max-width: 540px; }
+    .btn {
+      padding: 12px 32px; background: #a78bfa; color: #0f0f0f;
+      border-radius: 8px; text-decoration: none; font-weight: 600;
+      font-size: 15px; transition: background 0.2s;
+    }
+    .btn:hover { background: #c4b5fd; }
+
+    section { padding: 80px 60px; max-width: 1000px; margin: 0 auto; }
+    h2 { font-size: 28px; color: #fff; margin-bottom: 40px;
+      border-left: 4px solid #a78bfa; padding-left: 16px; }
+
+    .skills-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 16px;
+    }
+    .skill-card {
+      background: #1a1a1a; border: 1px solid #2a2a2a; border-radius: 10px;
+      padding: 20px; text-align: center; font-size: 15px; color: #ccc;
+      transition: border-color 0.2s;
+    }
+    .skill-card:hover { border-color: #a78bfa; color: #a78bfa; }
+
+    .projects-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;
+    }
+    .project-card {
+      background: #1a1a1a; border: 1px solid #2a2a2a; border-radius: 12px;
+      padding: 28px; transition: border-color 0.2s;
+    }
+    .project-card:hover { border-color: #a78bfa; }
+    .project-card h3 { font-size: 18px; color: #fff; margin-bottom: 10px; }
+    .project-card p { font-size: 14px; color: #999; line-height: 1.6; margin-bottom: 16px; }
+    .tag {
+      display: inline-block; background: #2a1f4a; color: #a78bfa;
+      font-size: 12px; padding: 4px 10px; border-radius: 20px; margin-right: 6px;
+    }
+    .project-link {
+      display: inline-block; margin-top: 16px; color: #a78bfa;
+      text-decoration: none; font-size: 13px; font-weight: 600;
+    }
+    .project-link:hover { text-decoration: underline; }
+
+    .about-text { font-size: 16px; color: #aaa; line-height: 1.9; max-width: 700px; }
+
+    .contact-box {
+      background: #1a1a1a; border: 1px solid #2a2a2a; border-radius: 12px;
+      padding: 40px; text-align: center;
+    }
+    .contact-box p { color: #aaa; margin-bottom: 24px; font-size: 16px; }
+    .contact-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .contact-links a {
+      color: #a78bfa; text-decoration: none; font-size: 15px;
+      border: 1px solid #a78bfa; padding: 10px 24px; border-radius: 8px;
+      transition: background 0.2s;
+    }
+    .contact-links a:hover { background: #a78bfa; color: #0f0f0f; }
+
+    footer { text-align: center; padding: 30px; color: #555; font-size: 13px; border-top: 1px solid #1a1a1a; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Varsha Reddy</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <h1>Hi, I'm <span>Varsha Reddy</span></h1>
+  <p>Computer Science Student · Python Developer · Aspiring Software Engineer</p>
+  <a href="#projects" class="btn">View My Work</a>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="about-text">
+    I'm a final-year Computer Science student at Mahaveer Institute of Science and Technology (2022–2026).
+    I enjoy building things with Python, analysing data, and creating clean web interfaces.
+    I'm actively looking for internship opportunities where I can contribute, learn fast, and grow alongside a strong team.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">Python</div>
+    <div class="skill-card">SQL</div>
+    <div class="skill-card">Pandas</div>
+    <div class="skill-card">NumPy</div>
+    <div class="skill-card">HTML</div>
+    <div class="skill-card">CSS</div>
+    <div class="skill-card">JavaScript</div>
+    <div class="skill-card">Git & GitHub</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <h3>Student Marks Calculator</h3>
+      <p>Python CLI tool that calculates total marks, average, letter grade and pass/fail status for multiple students.</p>
+      <span class="tag">Python</span>
+      <br>
+      <a class="project-link" href="https://github.com/VarshaReddyUggelli/student-marks-calculator" target="_blank">View on GitHub →</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Expense Tracker</h3>
+      <p>CLI app to log daily expenses by category, view spending history and generate category-wise summaries. Data saved in JSON.</p>
+      <span class="tag">Python</span>
+      <span class="tag">JSON</span>
+      <br>
+      <a class="project-link" href="https://github.com/VarshaReddyUggelli/expense-tracker" target="_blank">View on GitHub →</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Student Data Analysis</h3>
+      <p>Analyses student performance from a CSV file using Pandas. Generates class statistics, subject averages and top performer rankings.</p>
+      <span class="tag">Python</span>
+      <span class="tag">Pandas</span>
+      <br>
+      <a class="project-link" href="https://github.com/VarshaReddyUggelli/csv-data-analysis" target="_blank">View on GitHub →</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact-box">
+    <p>I'm open to internship opportunities. Feel free to reach out!</p>
+    <div class="contact-links">
+      <a href="https://github.com/VarshaReddyUggelli" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/varsha-reddy-600152376" target="_blank">LinkedIn</a>
+      <a href="mailto:your@email.com">Email Me</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Built by Varsha Reddy · 2026</p>
+</footer>
+
+</body>
+</html>
